@@ -1,4 +1,0 @@
-# FIA — never commit the owner secret or the generated nudge
-.cursor/skills/fia-inbox/fia.owner.local.json
-.cursor/rules/fia-inbox.generated.mdc
-fia-payload.json

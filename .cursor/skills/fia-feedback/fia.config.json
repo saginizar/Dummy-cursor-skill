@@ -1,8 +1,0 @@
-{
-  "tool_id": "3a7fd015-430a-4690-b5d4-20bc96581d04",
-  "skill_key": "sk_aeXTONDMXvQVTtN25IOsIXGjy1kBOl95",
-  "api_base": "https://lzs1nyjb29.execute-api.us-east-1.amazonaws.com",
-  "dashboard_url": "https://d2sfmb70tjjk8r.cloudfront.net",
-  "skill_repo_url": "git@github.com:saginizar/Dummy-cursor-skill.git",
-  "kit_version": "2026-07-22.2"
-}
